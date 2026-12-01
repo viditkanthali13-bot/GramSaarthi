@@ -1,0 +1,2 @@
+def get_market(location="Hazaribagh, Jharkhand"):
+    return {"location":location,"stats":[{"name":"Grocery shops","count":12,"status":"Commonly available"},{"name":"Dairy shops","count":6,"status":"Moderately available"},{"name":"Printing services","count":2,"status":"Limited in demo data"}],"opportunities":[{"name":"Digital Printing & Documentation","tag":"Local gap"},{"name":"Farm Equipment Rental","tag":"Seasonal need"},{"name":"Packaged Local Foods","tag":"Emerging"}]}
